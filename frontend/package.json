@@ -44,7 +44,7 @@
     "openapi-typescript": "^7.4.4",
     "playwright": "^1.63.0",
     "typescript": "^5.9.0",
-    "typescript-eslint": "^8.71.0",
+    "typescript-eslint": "^8.75.0",
     "vitest": "^5.0.2",
     "wrangler": "^4.144.0"
   },
